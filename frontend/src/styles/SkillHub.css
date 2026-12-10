@@ -1,0 +1,373 @@
+
+.skillhub-page {
+  min-height: 100vh;
+  padding: 35px 20px 70px;
+  background: #080f1e;
+  color: #e8eefb;
+}
+
+.skillhub-container {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.skillhub-back {
+  background: transparent;
+  color: #a9b9d5;
+  border: 1px solid #263651;
+  padding: 10px 17px;
+  border-radius: 9px;
+  cursor: pointer;
+  margin-bottom: 35px;
+}
+
+.skillhub-header {
+  margin-bottom: 32px;
+}
+
+.skillhub-tagline {
+  color: #6da8ff;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.skillhub-header h1 {
+  font-size: clamp(30px, 5vw, 46px);
+  margin: 12px 0;
+}
+
+.skillhub-header > p:last-child,
+.panel-description,
+.discover-heading p {
+  color: #9baac3;
+  line-height: 1.7;
+}
+
+.skillhub-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #263651;
+}
+
+.skillhub-tabs button {
+  background: transparent;
+  border: none;
+  color: #9baac3;
+  padding: 14px 18px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.skillhub-tabs button.active {
+  color: #78aaff;
+  border-bottom: 2px solid #438cff;
+}
+
+.skillhub-panel,
+.profile-card {
+  background: #101c30;
+  border: 1px solid #263651;
+  border-radius: 16px;
+  padding: 25px;
+}
+
+.skillhub-panel h2,
+.discover-heading h2 {
+  margin-top: 0;
+}
+
+.panel-description {
+  margin-bottom: 25px;
+}
+
+.skillhub-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.skillhub-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.skillhub-field label {
+  color: #c9d5e9;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.skillhub-field input,
+.skillhub-field textarea,
+.skillhub-field select {
+  width: 100%;
+  box-sizing: border-box;
+  background: #0a1425;
+  border: 1px solid #30435f;
+  border-radius: 9px;
+  padding: 13px;
+  color: #edf3ff;
+  font: inherit;
+  outline: none;
+}
+
+.skillhub-field input:focus,
+.skillhub-field textarea:focus,
+.skillhub-field select:focus {
+  border-color: #5795ff;
+}
+
+.skillhub-field textarea {
+  resize: vertical;
+}
+
+.skillhub-submit {
+  grid-column: 1 / -1;
+  background: linear-gradient(110deg, #347cf4, #6554e8);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.skillhub-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.skillhub-message {
+  padding: 13px 16px;
+  border-radius: 9px;
+  margin-bottom: 18px;
+}
+
+.skillhub-message.error {
+  background: #3b1924;
+  color: #ffb3bd;
+}
+
+.skillhub-message.success {
+  background: #123528;
+  color: #91e9bc;
+}
+
+.discover-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.refresh-button,
+.empty-state button {
+  background: #1d3b68;
+  border: 1px solid #416ca9;
+  color: #dceaff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.profile-card {
+  padding: 20px;
+}
+
+.profile-card-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.profile-avatar {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #234c85;
+  color: white;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.profile-card-top h3 {
+  margin: 0 0 5px;
+}
+
+.profile-card-top p,
+.profile-detail p,
+.profile-availability {
+  color: #a6b5cc;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.profile-detail {
+  margin-bottom: 15px;
+}
+
+.profile-detail strong {
+  font-size: 13px;
+  color: #77aaff;
+}
+
+.profile-detail p {
+  margin: 5px 0;
+}
+
+.profile-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.profile-tags span {
+  background: #1b3151;
+  color: #b7d3ff;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.portfolio-link {
+  display: inline-block;
+  color: #82b4ff;
+  margin: 10px 0;
+  text-decoration: none;
+}
+
+.profile-id {
+  color: #71839e;
+  font-size: 11px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 45px 15px;
+  background: #101c30;
+  border: 1px dashed #30435f;
+  border-radius: 14px;
+  color: #a6b5cc;
+}
+
+.empty-state h3 {
+  color: #e8eefb;
+}
+
+
+.skill-analysis-results {
+  margin-top: 32px;
+}
+
+.skill-analysis-results h2 {
+  margin: 28px 0 16px;
+  color: #f1f5f9;
+}
+
+.analysis-source {
+  display: inline-block;
+  margin: 12px 0;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.analysis-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.analysis-list .profile-card {
+  min-width: 0;
+}
+
+.analysis-list .profile-card p {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+
+@media (max-width: 650px) {
+  .skillhub-form,
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skillhub-panel {
+    padding: 18px;
+  }
+
+  .discover-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+
+/* Skill Gap Analysis Buttons */
+.skill-analysis-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.skill-analysis-actions button {
+  flex: 1;
+  min-width: 220px;
+}
+
+/* Analysis Result Label */
+.analysis-source {
+  margin: 24px 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Analysis Results Layout */
+.skill-analysis-results {
+  margin-top: 32px;
+}
+
+.skill-analysis-results h2 {
+  margin: 28px 0 16px;
+  color: #f1f5f9;
+}
+
+.analysis-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.analysis-list .profile-card {
+  min-width: 0;
+}
+
+.analysis-list .profile-card p {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}

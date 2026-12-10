@@ -1,0 +1,119 @@
+
+/* Idea Analyzer */
+
+.form-page {
+  width: min(820px, 100%);
+  margin: 25px auto;
+  padding: 35px 25px 75px;
+}
+
+.form-page h1 {
+  color: #f4f7ff;
+  font-size: clamp(32px, 5vw, 46px);
+  line-height: 1.2;
+}
+
+.back-button {
+  margin-bottom: 35px;
+  padding: 11px 15px;
+  border: 1px solid #31445b;
+  border-radius: 8px;
+  background: #102238;
+  color: #f4f7ff;
+  cursor: pointer;
+}
+
+.idea-form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.idea-form label {
+  margin-top: 10px;
+  color: #e1eaf7;
+  font-weight: 600;
+}
+
+.idea-form input,
+.idea-form textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #31445b;
+  border-radius: 9px;
+  background: #0d1b2c;
+  color: #f4f7ff;
+  font: inherit;
+}
+
+.idea-form input::placeholder,
+.idea-form textarea::placeholder {
+  color: #8194ac;
+}
+
+.idea-form input:focus,
+.idea-form textarea:focus {
+  outline: 2px solid #65bfff;
+  border-color: #65bfff;
+}
+
+.idea-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.idea-form .primary-button {
+  align-self: flex-start;
+  margin-top: 18px;
+}
+
+.result-card {
+  padding: 30px;
+  border: 1px solid #2a4058;
+  border-radius: 14px;
+  background: #102035;
+  overflow-wrap: anywhere;
+}
+
+.result-card h1,
+.result-card h3,
+.result-card h2 {
+  color: #f4f7ff;
+}
+
+.result-card h2 {
+  margin-top: 24px;
+}
+
+.result-card h3 {
+  margin-top: 25px;
+}
+
+.result-card p {
+  color: #b3c1d4;
+  line-height: 1.8;
+}
+
+.score {
+  font-size: 42px;
+  font-weight: 700;
+  color: #75c7ff !important;
+}
+
+.result-card ul,
+.result-card ol {
+  padding-left: 24px;
+  color: #b3c1d4;
+  line-height: 1.9;
+}
+
+.result-card li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 550px) {
+  .form-page {
+    padding: 25px 22px 50px;
+  }
+}

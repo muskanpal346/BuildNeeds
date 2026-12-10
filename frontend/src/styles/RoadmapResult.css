@@ -1,0 +1,645 @@
+
+.roadmap-result-page {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 35px 24px 70px;
+  color: #eaf2ff;
+}
+
+.result-back {
+  background: transparent;
+  color: #a9c4e8;
+  border: 1px solid #293c58;
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  margin-bottom: 25px;
+  transition: 0.2s;
+}
+
+.result-back:hover {
+  background: #172a43;
+  color: white;
+}
+
+.result-hero {
+  padding: 38px;
+  border: 1px solid #24466a;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #102b49, #101b35 65%, #172e50);
+  margin-bottom: 25px;
+}
+
+.result-tag {
+  color: #38bdf8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.result-hero h1 {
+  font-size: clamp(30px, 5vw, 43px);
+  margin: 13px 0;
+  color: #ffffff;
+}
+
+.result-hero p {
+  color: #b7c9df;
+  line-height: 1.7;
+}
+
+.fallback-notice {
+  margin-top: 18px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background: #26354d;
+  color: #d9e9ff;
+  font-size: 13px;
+}
+
+/* Progress dashboard */
+
+.visual-dashboard {
+  display: grid;
+  grid-template-columns: 0.9fr 1.4fr;
+  gap: 18px;
+  margin-bottom: 45px;
+}
+
+.progress-chart-card,
+.progress-stats {
+  background: #111f35;
+  border: 1px solid #263b59;
+  border-radius: 18px;
+  padding: 25px;
+}
+
+.progress-chart-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.progress-donut {
+  width: 145px;
+  height: 145px;
+  min-width: 145px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.donut-inner {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background: #111f35;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.donut-inner strong {
+  font-size: 29px;
+  color: #ffffff;
+}
+
+.donut-inner span {
+  color: #91a9c6;
+  font-size: 11px;
+}
+
+.chart-description h2 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.chart-description p {
+  color: #91a9c6;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.progress-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+
+.stat-card {
+  background: #192b44;
+  padding: 18px 12px;
+  border-radius: 13px;
+  text-align: center;
+}
+
+.stat-icon {
+  display: block;
+  font-size: 21px;
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 25px;
+  color: #ffffff;
+}
+
+.stat-card p {
+  color: #91a9c6;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+/* Flowchart */
+
+.journey-section {
+  margin-top: 25px;
+}
+
+.journey-heading {
+  margin-bottom: 25px;
+}
+
+.journey-heading h2 {
+  font-size: 27px;
+  margin: 9px 0;
+}
+
+.journey-heading p {
+  color: #91a9c6;
+  font-size: 14px;
+}
+
+.journey-flow {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.journey-item {
+  position: relative;
+}
+
+.journey-node {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 19px;
+  text-align: left;
+  border: 1px solid #293e5b;
+  border-radius: 15px;
+  background: #111f35;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.journey-node:hover,
+.journey-node.node-active {
+  border-color: #38bdf8;
+  background: #162b46;
+  transform: translateY(-2px);
+}
+
+.journey-node.node-completed {
+  border-left: 4px solid #22c55e;
+}
+
+.node-number {
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #1d4264;
+  color: #7dd3fc;
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.node-completed .node-number {
+  background: #14533d;
+  color: #86efac;
+}
+
+.node-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.node-content strong {
+  font-size: 15px;
+}
+
+.node-content small {
+  color: #91a9c6;
+  font-size: 12px;
+}
+
+.stage-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: #26354d;
+  color: #b8c9df;
+}
+
+.stage-status.completed {
+  background: #123d32;
+  color: #86efac;
+}
+
+.stage-status.in-progress {
+  background: #3a321b;
+  color: #fcd34d;
+}
+
+.node-arrow {
+  color: #7dd3fc;
+  font-size: 22px;
+  width: 20px;
+  text-align: center;
+}
+
+.node-progress-track {
+  height: 4px;
+  margin: 0 18px;
+  background: #26364d;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.node-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0ea5e9, #38bdf8);
+  transition: width 0.3s;
+}
+
+.journey-connector {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #38bdf8;
+  font-size: 25px;
+}
+
+/* Expanded stage details */
+
+.stage-detail-panel {
+  margin: 12px 0 8px 59px;
+  padding: 23px;
+  border: 1px solid #294b6c;
+  border-radius: 15px;
+  background: #0d192b;
+  animation: stageOpen 0.25s ease;
+}
+
+@keyframes stageOpen {
+  from {
+    opacity: 0;
+    transform: translateY(-7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stage-detail-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.stage-detail-heading h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.stage-detail-heading p {
+  color: #91a9c6;
+  font-size: 12px;
+}
+
+.detail-count {
+  color: #7dd3fc;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.stage-task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.roadmap-task {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  background: #172940;
+  border-radius: 9px;
+  cursor: pointer;
+  color: #d9e6f7;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.roadmap-task input {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  accent-color: #38bdf8;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.task-done {
+  text-decoration: line-through;
+  color: #718ba8;
+}
+
+/* Completion and new roadmap */
+
+.roadmap-finished {
+  margin: 30px 0;
+  padding: 22px;
+  text-align: center;
+  background: #123d32;
+  color: #86efac;
+  border: 1px solid #23734f;
+  border-radius: 14px;
+  font-weight: 700;
+}
+
+.new-roadmap-button {
+  display: block;
+  margin: 35px auto 0;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(110deg, #0284c7, #2563eb);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.new-roadmap-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px #0284c744;
+}
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+  .visual-dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .roadmap-result-page {
+    padding: 20px 14px 45px;
+  }
+
+  .result-hero {
+    padding: 25px 20px;
+  }
+
+  .progress-chart-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .progress-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-node {
+    gap: 10px;
+    padding: 13px 10px;
+  }
+
+  .node-content strong {
+    font-size: 12px;
+  }
+
+  .stage-status {
+    font-size: 9px;
+    padding: 5px 7px;
+  }
+
+  .stage-detail-panel {
+    margin-left: 10px;
+    padding: 15px;
+  }
+}
+
+
+
+/* ===== LARGER ROADMAP DASHBOARD ===== */
+
+.roadmap-result-page {
+  width: min(1400px, 92vw);
+  max-width: none;
+  margin-left: 50%;
+  transform: translateX(-50%);
+  padding: 40px 30px 80px;
+}
+
+/* Larger hero section */
+.result-hero {
+  padding: 48px;
+  min-height: 210px;
+}
+
+.result-hero h1 {
+  font-size: 46px;
+}
+
+.result-hero p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* Bigger dashboard cards */
+.visual-dashboard {
+  gap: 24px;
+  margin-bottom: 55px;
+}
+
+.progress-chart-card,
+.progress-stats {
+  padding: 32px;
+  min-height: 210px;
+}
+
+.progress-donut {
+  width: 175px;
+  height: 175px;
+  min-width: 175px;
+}
+
+.donut-inner {
+  width: 135px;
+  height: 135px;
+}
+
+.donut-inner strong {
+  font-size: 36px;
+}
+
+.chart-description h2 {
+  font-size: 23px;
+}
+
+.chart-description p {
+  font-size: 15px;
+}
+
+.stat-card {
+  padding: 25px 15px;
+  min-height: 125px;
+}
+
+.stat-card strong {
+  font-size: 30px;
+}
+
+.stat-card p {
+  font-size: 13px;
+}
+
+/* Larger flowchart */
+.journey-heading h2 {
+  font-size: 32px;
+}
+
+.journey-heading p {
+  font-size: 16px;
+}
+
+.journey-flow {
+  max-width: 1100px;
+}
+
+.journey-node {
+  min-height: 95px;
+  padding: 23px 28px;
+  gap: 22px;
+}
+
+.node-number {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  font-size: 22px;
+}
+
+.node-content strong {
+  font-size: 18px;
+}
+
+.node-content small {
+  font-size: 14px;
+}
+
+.stage-status {
+  font-size: 12px;
+  padding: 8px 13px;
+}
+
+.node-arrow {
+  font-size: 26px;
+}
+
+.node-progress-track {
+  height: 6px;
+  margin: 0 25px;
+}
+
+.journey-connector {
+  height: 55px;
+  font-size: 30px;
+}
+
+/* Bigger expanded task boxes */
+.stage-detail-panel {
+  margin-left: 75px;
+  padding: 30px;
+}
+
+.stage-detail-heading h3 {
+  font-size: 21px;
+}
+
+.stage-detail-heading p,
+.detail-count {
+  font-size: 14px;
+}
+
+.stage-task-list {
+  gap: 15px;
+}
+
+.roadmap-task {
+  padding: 17px 20px;
+  font-size: 15px;
+  gap: 15px;
+}
+
+.roadmap-task input {
+  width: 19px;
+  height: 19px;
+}
+
+/* Larger buttons */
+.result-back,
+.new-roadmap-button {
+  font-size: 15px;
+  padding: 15px 24px;
+}
+
+@media (max-width: 800px) {
+  .roadmap-result-page {
+    width: 94vw;
+    padding: 25px 12px 50px;
+  }
+
+  .result-hero {
+    padding: 28px;
+  }
+
+  .result-hero h1 {
+    font-size: 32px;
+  }
+
+  .journey-node {
+    padding: 16px 12px;
+    gap: 10px;
+  }
+
+  .node-content strong {
+    font-size: 13px;
+  }
+
+  .stage-detail-panel {
+    margin-left: 10px;
+    padding: 18px;
+  }
+}
+
