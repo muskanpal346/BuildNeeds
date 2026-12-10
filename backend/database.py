@@ -1,29 +1,42 @@
 
+import os
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, DeclarativeBase
 
-# SQLite database file
-DATABASE_URL = "sqlite:///./foundersflow.db"
-
-# Create database connection
-engine = create_engine(
-    DATABASE_URL,
-    connect_args={"check_same_thread": False}
+# Use PostgreSQL on Render and SQLite locally
+DATABASE_URL = os.getenv(
+    "DATABASE_URL",
+    "sqlite:///./foundersflow.db"
 )
 
-# Create database sessions
+# Support Render's PostgreSQL URL format
+if DATABASE_URL.startswith("postgres://"):
+    DATABASE_URL = DATABASE_URL.replace(
+        "postgres://", "postgresql://", 1
+    )
+
+# SQLite-specific configuration
+connect_args = (
+    {"check_same_thread": False}
+    if DATABASE_URL.startswith("sqlite")
+    else {}
+)
+
+engine = create_engine(
+    DATABASE_URL,
+    connect_args=connect_args,
+    pool_pre_ping=True
+)
+
 SessionLocal = sessionmaker(
     autocommit=False,
     autoflush=False,
     bind=engine
 )
 
-# Base class for database models
 class Base(DeclarativeBase):
     pass
 
-
-# Database session dependency
 def get_db():
     db = SessionLocal()
     try:
